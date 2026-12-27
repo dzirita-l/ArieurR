@@ -499,7 +499,9 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
 .powered img { display: block; height: 18px; width: auto; }
 </style>
 <style>
-.size-btn.active { outline: 2px solid #000; outline-offset: 0; border-radius: 12px; }
+.size-btn { position: relative; }
+.size-btn.active { filter: none; }
+.size-btn.active::after { content: ""; position: absolute; box-sizing: border-box; left: 3%; top: 1.2%; width: 94%; height: 94%; border: 2.5px solid #000; border-radius: 50%; pointer-events: none; }
 .color-btn.active { outline: 1.5px solid #000; outline-offset: 2px; }
 </style>
 </main>
